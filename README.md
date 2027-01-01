@@ -267,6 +267,14 @@ We provide a [real-world control interface](https://github.com/MiYanDoris/GraspV
 
 <img src="figs/real-world.png" alt="camera_setup" width="30%" height="30%" style="display: block; margin: 0 auto;">
 
+### Scoring a real-world grasp
+
+[![GraspVLA, 90.0% mean grasp success on web-only categories within three attempts](https://img.shields.io/badge/Franka%20%C2%B7%20web%20categories-90.0%25%20success-056B76)](https://physicalysis.com/rankings/picking/franka-web#chart "View the results on Physicalysis")
+
+For the Franka Panda tests in [Table 1](https://arxiv.org/pdf/2505.03233v3#page=6), a trial counted as successful if the robot grasped the target within **three attempts**. Each setup used 15 objects and two trials per object.
+
+Averaging the five setup columns gives **90.0%** for categories seen only in web data and [**93.3%** for categories in SynGrasp-1B](https://physicalysis.com/rankings/picking/franka-seen#chart). Exclude the `SPL` column from this mean. It also accounts for path length.
+
 ## Citation
 
 If you find this work useful, please cite:
